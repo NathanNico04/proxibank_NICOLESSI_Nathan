@@ -1,4 +1,4 @@
-package com.example.proxibank_nicolessi_nathan;
+package org.formation;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
